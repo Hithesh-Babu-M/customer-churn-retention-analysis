@@ -26,7 +26,7 @@ large the revenue impact is, as a starting point for retention work.
 
 ## Dashboard
 
-![Churn Dashboard](images/Dashboard image'.png)
+![Churn Dashboard](images/Dashboard%20image%27.png)
 
 The dashboard shows customer count (7,043), churn rate (26.54%), the monthly charges of
 churned customers (the card labelled "Revenue at Risk", 139.13K a month), churn rate by
